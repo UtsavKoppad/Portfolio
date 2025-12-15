@@ -198,3 +198,100 @@ body {
   font-size: 14px;
   color: var(--muted-text);
 }
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  /* Navbar */
+  .navbar {
+    padding: 0 10px;
+    height: auto;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav {
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .nav a {
+    font-size: 16px;
+  }
+
+  /* Hero */
+  .hero {
+    padding: 20px;
+    min-height: calc(100vh - 120px);
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .hero h2 {
+    font-size: 20px;
+  }
+
+  .hero p {
+    font-size: 14px;
+    margin-bottom: 20px;
+  }
+
+  .actions {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  /* Skills */
+  .skills {
+    padding: 40px 20px;
+  }
+
+  .skills h3 {
+    font-size: 24px;
+    margin-bottom: 30px;
+  }
+
+  .skill {
+    padding: 15px;
+    font-size: 16px;
+  }
+
+  .skill img {
+    width: 60px !important;
+    height: 60px !important;
+  }
+
+  /* Projects */
+  .projects {
+    padding: 40px 20px;
+  }
+
+  .projects h3 {
+    font-size: 24px;
+    margin-bottom: 30px;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .project-card {
+    padding: 20px;
+  }
+
+  .project-image {
+    height: 150px;
+  }
+
+  .project-card h4 {
+    font-size: 18px;
+  }
+
+  .project-card p {
+    font-size: 13px;
+  }
+}
